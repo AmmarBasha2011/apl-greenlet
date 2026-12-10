@@ -1,0 +1,20 @@
+{
+  "name": "greenlet",
+  "package": "greenlet",
+  "version": "1.0.0",
+  "title": "مكتبة greenlet للغة APL",
+  "description": "مكتبة greenlet للغة APL. كلمات عربية للغة APL تلف حزمة greenlet.",
+  "entry": "greenlet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "greenlet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "greenlet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-greenlet"
+}

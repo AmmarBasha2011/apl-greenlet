@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة greenlet للغة APL
 
 مكتبة greenlet للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `greenlet`.
